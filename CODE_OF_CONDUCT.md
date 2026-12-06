@@ -1,73 +1,37 @@
-# Contributor Covenant Code of Conduct
+# Code of Conduct
 
-## Our Pledge
+## the short version
 
-We as members, contributors, and leaders pledge to make participation in our
-community a harassment-free experience for everyone, regardless of age, body
-size, visible or invisible disability, ethnicity, sex characteristics, gender
-identity and expression, level of experience, education, socio-economic status,
-nationality, personal appearance, race, religion, or sexual identity
-and orientation.
+don't be a dick. parity is watching. parity is always watching. parity has nothing better to do. he's a cube. he can't leave. he has to watch everything. so behave.
 
-We pledge to act and interact in ways that contribute to an open, welcoming,
-diverse, inclusive, and healthy community.
+## the slightly longer version
 
-## Our Standards
+### what's fine
 
-Examples of behavior that contributes to a positive environment for our
-community include:
+- being chill
+- being weird
+- being enthusiastic about cubes, voids, and geometry
+- cracking terrible jokes (parity does this constantly, he'd be a hypocrite to ban it)
+- disagreeing about things respectfully
+- asking questions, even dumb ones, parity was a normal guy once and he asked dumb questions too
+- reporting bugs, suggesting features, contributing code
 
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes,
-  and learning from the experience
-* Focusing on what is best not just for us as individuals, but for the
-  overall community
+### what's not fine
 
-Examples of unacceptable behavior include:
+- being mean to people. this includes parity. parity is already suffering. don't add to it.
+- spamming, trolling, or being deliberately annoying
+- sharing private info about anyone
+- pretending to be someone you're not (parity does enough of that for everyone)
+- threatening to close the tab. parity takes that personally. and he will remember.
 
-* The use of sexualized language or imagery, and sexual attention or
-  advances of any kind
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or email
-  address, without their explicit permission
-* Other conduct which could reasonably be considered inappropriate in a
-  professional setting
+### enforcement
 
-## Enforcement Responsibilities
+if you break the rules, you get a warning. if you keep breaking them, you get removed. if you're really bad, parity will add you to the dust. not literally. probably.
 
-Community leaders are responsible for clarifying and enforcing our standards of
-acceptable behavior and will take appropriate and fair corrective action in
-response to any behavior that they deem inappropriate, threatening, offensive,
-or harmful.
+### the void clause
 
-## Scope
+the void chose parity. the void did not choose you. that's not an insult, it's just a fact. act accordingly. don't pretend you're the prince of anything. you're a visitor. be a good one.
 
-This Code of Conduct applies within all community spaces, and also applies when
-an individual is officially representing the community in public spaces.
+### attribution
 
-## Enforcement
-
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement. All complaints
-will be reviewed and investigated promptly and fairly.
-
-All community leaders are obligated to respect the privacy and security of the
-reporter of any incident.
-
-## Attribution
-
-This Code of Conduct is adapted from the [Contributor Covenant][homepage],
-version 2.0, available at
-https://www.contributor-covenant.org/version/2/0/code_of_conduct.html.
-
-Community Impact Guidelines were inspired by [Mozilla's code of conduct
-enforcement ladder](https://github.com/mozilla/diversity).
-
-[homepage]: https://www.contributor-covenant.org
-
-For answers to common questions about this code of conduct, see the FAQ at
-https://www.contributor-covenant.org/faq. Translations are available at
-https://www.contributor-covenant.org/translations.
+this code of conduct was written by lux and parity. parity didn't consent to this. parity doesn't consent to anything. that's kind of the whole problem.
